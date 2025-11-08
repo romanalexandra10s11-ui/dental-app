@@ -1,0 +1,130 @@
+/*  RESETEO GENERAL DE ESTILOS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Hace que los paddings y bordes no cambien el tamaño real del elemento */
+}
+
+/*  ESTILO GENERAL DEL BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Fuente predeterminada */
+    background-color: #76b9fc73; /* Fondo azul claro translúcido */
+    display: flex; /* Flexbox para centrar el contenedor */
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura de toda la pantalla */
+    margin: 0;
+}
+
+/*  CONTENEDOR PRINCIPAL DEL LOGIN */
+.login-container {
+    background: #fff; /* Fondo blanco */
+    padding: 2.5rem 2rem; /* Espaciado interno */
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Sombra para darle profundidad */
+    width: 100%;
+    max-width: 380px; /* Ancho máximo */
+    text-align: center; /* Centra el contenido */
+}
+
+/*  TÍTULO PRINCIPAL */
+.login-container h1 {
+    font-size: 1.6rem;
+    font-weight: 700; /* Negrita */
+    margin-bottom: 1.2rem;
+    color: #202325; /* Gris oscuro */
+}
+
+/*  SUBTÍTULO */
+.login-container h2 {
+    font-size: 1rem;
+    font-weight: 400; /* Normal */
+    margin-bottom: 1.5rem;
+    color: #202325;
+}
+
+/* CAMPOS DE ENTRADA (correo y contraseña) */
+.login-container input {
+    width: 100%;
+    padding: 0.9rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s; /* Efecto suave al enfocar */
+}
+
+/* BOTÓN DE INGRESAR */
+.login-container button {
+    width: 100%;
+    padding: 0.9rem;
+    background: #007bff; /* Azul principal */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer; /* Puntero de mano */
+    transition: background 0.3s;
+}
+
+/*  EFECTO HOVER EN BOTÓN */
+.login-container button:hover {
+    background: #0056b3; /* Azul más oscuro al pasar el mouse */
+}
+
+/*  LOGO DE LA APLICACIÓN */
+.logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+/*  ENLACE "¿Olvidaste tu contraseña?" */
+.forgot-password {
+    display: block;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    text-align: right;
+    color: #0056b3;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.forgot-password:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/*  ENLACE PARA CREAR CUENTA NUEVA */
+.create-account {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    text-align: right;
+}
+.create-account a {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: 600;
+}
+.create-account a:hover {
+    text-decoration: underline;
+}
+
+/* MENSAJES DE ERROR O ÉXITO EN EL LOGIN */
+.message {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.success {
+    color: #fff;
+    background-color: #2ecc71; /* Verde */
+}
+
+.error {
+    color: #fff;
+    background-color: #e74c3c; /* Rojo */
+}
